@@ -1,193 +1,221 @@
-# 2D Platformer Game
+<div align="center">
 
-[![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen)](https://github.com/naveenlabs/2D-Platformer-Game) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Language: JavaScript](https://img.shields.io/badge/Language-JavaScript-blue)](README.md)
+<img src="Assets/banner.png" alt="2D Platformer: Welcome Home" width="100%"/>
 
-A fully playable 2D platformer game built with p5.js. Features character animation, enemy AI, collision detection, collectible diamonds, canyon obstacles, and dynamic audio. Navigate through an expansive level, collect diamonds, and reach the flagpole to win.
+<br/>
 
-## Overview
+[![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![Play locally](https://img.shields.io/badge/Play-Locally-ff90c0?style=for-the-badge&logo=gamepad&logoColor=white)](#-play-it)
 
-This is a complete, interactive platformer game demonstrating core game development concepts including physics simulation, collision detection, enemy AI, state management, and audio integration. Players navigate through a challenging level filled with platforms, enemies, and collectible diamonds.
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()
+[![p5.js](https://img.shields.io/badge/p5.js-ED225D?style=flat-square&logo=p5dotjs&logoColor=white)]()
+[![p5.sound](https://img.shields.io/badge/p5.sound-Audio-ED225D?style=flat-square)]()
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)]()
 
-## Main Interface
+**A side-scrolling night-time platformer where every mountain, crystal, enemy and heart is drawn in code.**<br/>
+Cross the canyons, climb the crystal platforms, dodge the patrols and bring all six diamonds home.
 
-![Gameplay Screenshot](Assets/game-interface.png)
+[Gameplay](#-gameplay) •
+[The Level](#%EF%B8%8F-the-whole-level) •
+[Features](#-features) •
+[How It Works](#%EF%B8%8F-how-it-works) •
+[Play It](#-play-it)
 
-## Features
+</div>
 
-- **Character Animation** – 8 different animated poses for movement and states
-- **Physics & Gravity** – Realistic gravity, jumping mechanics, and collision response
-- **Platform Jumping** – Navigate using crystal-designed platforms
-- **Enemy AI** – Patrolling enemies with collision detection
-- **Canyon Obstacles** – Deadly gaps that cause instant death
-- **Collectible Diamonds** – 6 diamonds scattered throughout level with glowing effects
-- **Audio System** – Background music + sound effects (jump, collect, death)
-- **Dynamic UI** – Real-time score display with beating heart lives counter
-- **Side-Scrolling Camera** – Follows player through expansive level
-- **Win Condition** – Reach flagpole after collecting all diamonds
-- **Visual Polish** – Shadow effects, gradient backgrounds, animated weather elements
+<br/>
 
-## Controls
+## 🎮 Gameplay
 
-| Input | Action |
-|-------|--------|
-| Arrow Keys / WASD | Move left and right |
-| Space / Up Arrow / W | Jump |
+<div align="center">
+<img src="Assets/gameplay-highlights.webp" alt="Gameplay highlights: climbing crystal platforms, collecting diamonds and reaching the Welcome Home banner" width="100%"/>
+<sub><i>Real gameplay, recorded frame by frame from the game itself: the crystal-platform climb, a double diamond above a patrolling enemy, and the finish.</i></sub>
+<br/><br/>
 
-## Tech Stack
+🎬 **[Watch the full winning run (24 s · 1024×576 · 60 fps)](Assets/gameplay-full-run.mp4)**
 
-- **JavaScript** – Core game logic
-- **p5.js** – Canvas rendering and animation
-- **p5.sound.js** – Audio management
-- **HTML5** – Document structure
-- **Custom Fonts** – Bungee (titles), Honk (UI)
+</div>
 
-## Gameplay
+<br/>
 
-**Objective:** Collect all 6 diamonds and reach the flagpole to win.
+## ✦ At a Glance
 
-**Lives System:** Start with 3 lives. Lose a life by:
-- Touching an enemy
-- Falling into a canyon
-- Falling below the screen
+<table>
+<tr>
+<td align="center" width="16%"><h3>💎 6</h3><sub>diamonds<br/>to collect</sub></td>
+<td align="center" width="16%"><h3>❤️ 3</h3><sub>lives with<br/>beating hearts</sub></td>
+<td align="center" width="16%"><h3>⛰️ 7</h3><sub>deadly<br/>canyons</sub></td>
+<td align="center" width="16%"><h3>🔷 14</h3><sub>crystal<br/>platforms</sub></td>
+<td align="center" width="16%"><h3>🥷 7</h3><sub>patrolling<br/>enemies</sub></td>
+<td align="center" width="16%"><h3>🧍 6</h3><sub>character<br/>poses</sub></td>
+</tr>
+</table>
 
-**Level Design:**
-- 7 deadly canyons of varying widths
-- 10+ platforms for navigation
-- Multiple enemies patrolling different zones
-- Expansive level design (~7200px wide)
+<br/>
 
-**Audio:**
-- Background music loops continuously
-- Sound effects for jump, diamond collection, and death
-- Volume balanced for gameplay feedback
+## 🗺️ The Whole Level
 
-## Game Architecture
+<div align="center">
+<img src="Assets/level-route.png" alt="The entire level stitched into one panorama with the winning route traced in gold" width="100%"/>
+<sub><i>The entire level, rendered from the game and stitched into one panorama. The gold line is a real winning route (all 6 diamonds, no lives lost), and the numbers mark each diamond pickup.</i></sub>
+</div>
 
-### Core Systems
+<br/>
 
-**Physics Engine**
-- Gravity simulation with acceleration
-- Jump velocity and falling detection
-- Platform collision with tolerance checks
-- Canyon fall detection
+**🎯 Objective:** collect all **6 diamonds**, then reach the **Welcome Home** banner. The banner only accepts you once your score reads 6/6.
 
-**Collision Detection**
-- Distance-based detection for diamonds and enemies
-- Bounding box checks for platforms
-- Multi-condition checks for canyon detection
+**💀 You lose a life by:** falling into a canyon, or touching a patrolling enemy. Lose all three and it's *Mission Failed*.
 
-**Animation System**
-- Character pose switching based on movement state
-- Limb rotation using transform matrices
-- Visual effects (shadows, glows, beats)
+<br/>
 
-**Enemy AI**
-- Horizontal patrol within defined ranges
-- Boundary detection and direction reversal
-- Contact detection with player
+## ✨ Features
 
-**Audio Management**
-- Preloading all sounds on startup
-- Volume control per sound type
-- One-time sound triggers (death sound)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Getting Started
+**🏃 Character & Movement**
+- Six hand-drawn stick-figure poses: standing, walking left and right, jumping left, right and forward
+- Instant 170 px jump with 4 px-per-frame gravity
+- Side-scrolling camera that keeps the hero centred
 
-### Prerequisites
-- Any modern web browser
-- Local web server (required for audio and font loading)
+**🔷 World**
+- Gradient night sky with a field of 1,000 stars and drifting clouds
+- Low-poly mountains, glowing street lamps, pink crystal platforms
+- A translucent background redraw that leaves soft motion trails
 
-### Installation
+</td>
+<td width="50%" valign="top">
 
-1. **Clone the repository:**
+**⚔️ Challenge**
+- 7 canyons, from a 150 px hop to 1,100 px gaps you can only cross by platform
+- 7 enemies on patrol routes, including one guarding the high ground
+- Diamonds placed on platforms, so every one is a mini-puzzle
+
+**🔊 Polish**
+- Background music, plus jump, diamond and death sound effects
+- Glowing diamonds and HUD with canvas shadow blur
+- Pulsing pixel-heart life counter
+- *Mission Accomplished* / *Mission Failed* end screens in custom fonts
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🕹️ Controls
+
+| Action | Keys |
+|---|---|
+| Move left | <kbd>←</kbd> or <kbd>A</kbd> |
+| Move right | <kbd>→</kbd> or <kbd>D</kbd> |
+| Jump | <kbd>Space</kbd>, <kbd>↑</kbd> or <kbd>W</kbd> |
+
+> [!TIP]
+> Background music starts on your first key press, because browsers block audio until you interact with the page.
+
+<br/>
+
+## ⚙️ How It Works
+
+```mermaid
+flowchart LR
+    P["preload()<br/>sounds + fonts"] --> S["setup()<br/>canvas 1024×576<br/>build level"]
+    S --> D["draw() loop"]
+    D --> B["🌌 scene.js<br/>sky · stars · mountains<br/>clouds · lamps"]
+    D --> W["🌍 world<br/>canyons · diamonds<br/>platforms · enemies"]
+    D --> C["🧍 character.js<br/>pose by state"]
+    D --> H["❤️ template.js<br/>score + hearts HUD"]
+    D --> X["📐 physics<br/>gravity · platforms<br/>canyon falls"]
+    K["⌨️ keyPressed /<br/>keyReleased"] --> X
+    X --> G["🏁 gameover.js<br/>lives · reset · win"]
+```
+
+<details>
+<summary><b>📐 The physics, in numbers</b></summary>
+<br/>
+
+| Rule | Value |
+|---|---|
+| Walking speed | 5 px per frame |
+| Jump | instant lift of 170 px, only when grounded |
+| Gravity | fall of 4 px per frame until landing |
+| Platform landing window | character within 10 px above the platform's surface |
+| Canyon fall | 10 px per frame, and a life is lost once off-screen |
+| Diamond pickup radius | 30 px |
+| Enemy contact radius | 40 px |
+| Win condition | within 10 px of the banner **and** 6/6 diamonds |
+
+</details>
+
+<details>
+<summary><b>🗂️ Code tour</b></summary>
+<br/>
+
+| File | Responsibility |
+|---|---|
+| `sketch.js` | Globals, asset preloading, level layout, the main `draw()` loop, physics and keyboard input |
+| `scene.js` | Gradient sky, star field, mountains, clouds, street lamps and background music |
+| `character.js` | Six stick-figure poses, chosen from the movement state |
+| `platform.js` | Crystal platforms built with a factory function, plus landing detection |
+| `enemy.js` | `Enemy` constructor: patrol motion, drawing and contact detection |
+| `canyon.js` | Canyon drawing and fall detection |
+| `collectable.js` | Diamond drawing, glow and pickup |
+| `template.js` | HUD: diamond counter and pulsing hearts |
+| `gameover.js` | `init()` reset, lives, the Welcome Home banner and end screens |
+
+</details>
+
+<br/>
+
+## 🚀 Play It
+
 ```bash
 git clone https://github.com/naveenlabs/2D-Platformer-Game.git
-cd 2D-Platformer-Game
-```
-
-2. **Run a local server:**
-
-**Python:**
-```bash
+cd 2D-Platformer-Game/Project
 python3 -m http.server 8000
-# Visit http://localhost:8000
+```
+Open **http://localhost:8000** and press any arrow key to start.
+
+> [!IMPORTANT]
+> Run it through a local server rather than double-clicking `index.html`. Browsers block the sound files and fonts when loaded from `file://`.
+
+<br/>
+
+## 📁 Repository Structure
+
+```
+2D-Platformer-Game/
+├── Project/
+│   ├── index.html
+│   ├── sketch.js · scene.js · character.js · enemy.js · platform.js
+│   ├── canyon.js · collectable.js · template.js · gameover.js
+│   ├── p5.min.js · p5.sound.js
+│   ├── Music/        BackGround · Jump · Diamond · Death (.mp3)
+│   └── Fonts/        Bungee · Honk
+├── Documentation/
+│   └── Game Project Commentary.pdf
+├── Assets/           README media (banner, gameplay, level map)
+└── LICENSE
 ```
 
-**Node.js:**
-```bash
-npx http-server
-```
+<br/>
 
-3. **Play:**
-- Move with arrow keys or WASD
-- Jump with space or up arrow
-- Collect diamonds
-- Reach the flagpole to win
+## 📚 Documentation
 
-## Game Features Explained
+📄 **[Game Project Commentary](Documentation/Game%20Project%20Commentary.pdf)**: the development journey, from first drawing functions to interactivity, game logic and audio integration.
 
-**Character Movement**
-- Smooth left/right movement with continuous input
-- Gravity-based jumping with proper arc
-- Animation states respond to movement direction
+## 👤 Author
 
-**Enemy Patrols**
-- Enemies patrol horizontally within their zones
-- Bounce back when reaching patrol boundaries
-- Instant death on contact with player
+**Dhanarasu Naveen** · BSc Computer Science, University of London (via SIM Singapore)
 
-**Diamond Collection**
-- Glowing cyan appearance for easy visibility
-- Proximity-based collection (30px radius)
-- Score increments as each diamond collected
+## 📝 License
 
-**Platform Navigation**
-- Platforms act as safe landing zones
-- Jump from platforms to reach higher areas
-- Multiple platform chains create level progression
+Released under the [MIT License](LICENSE).
 
-**Canyon Dangers**
-- Various widths create different difficulty levels
-- Walking or falling into canyon causes instant death
-- Requires careful positioning and jumping
-
-## Project Documentation
-
-📄 **[View Project Commentary](Documentation/Game%20Project%20Commentary.pdf)**
-
-Detailed documentation covering game design, technical implementation, and evaluation.
-
-## Browser Support
-
-| Browser | Support |
-|---------|---------|
-| Chrome | ✅ Full |
-| Firefox | ✅ Full |
-| Safari | ✅ Full |
-| Edge | ✅ Full |
-
-## Performance
-
-- Stable 60 FPS gameplay
-- Quick load time with asset preloading
-- Optimized collision checks
-
-## Author
-
-**Dhanarasu Naveen**  
-Computer Science (AI & Machine Learning Specialisation)  
-University of London via SIM Singapore
-
-## License
-
-MIT License – see [LICENSE](LICENSE) file for details
-
-## Resources
-
-- [p5.js Documentation](https://p5js.org/)
-- [p5.sound Reference](https://p5js.org/reference/#/libraries/p5.sound)
-- [Game Development Concepts](https://developer.mozilla.org/en-US/docs/Games)
-
----
-
-**A complete, fully functional platformer game demonstrating core game development principles.**
+<div align="center">
+<br/>
+<sub>Made with <b>p5.js</b>, every pixel drawn in code.</sub>
+</div>
