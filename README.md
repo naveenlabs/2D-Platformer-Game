@@ -7,6 +7,7 @@
 [![Status: Complete](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Module](https://img.shields.io/badge/CM1005-Introduction%20to%20Programming%20I-ff90c0?style=for-the-badge)]()
+[![Assessment](https://img.shields.io/badge/Assessment-Final-ff90c0?style=for-the-badge)]()
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)]()
 [![p5.js](https://img.shields.io/badge/p5.js-ED225D?style=flat-square&logo=p5dotjs&logoColor=white)]()
@@ -217,5 +218,5 @@ Released under the [MIT License](LICENSE).
 
 <div align="center">
 <br/>
-<sub>Built for <b>CM1005 Introduction to Programming I</b> · BSc Computer Science, University of London</sub>
+<sub>Built for <b>CM1005 Introduction to Programming I</b> (final) · BSc Computer Science, University of London</sub>
 </div>
